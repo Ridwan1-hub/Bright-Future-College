@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0b85a08a.css",
+    "main.js": "/static/js/main.2b3a4b82.js",
+    "static/media/students.jpeg": "/static/media/students.53ad959430f4c55ee819.jpeg",
+    "static/media/events.jpeg": "/static/media/events.a7d1f2eeb3df762bc489.jpeg",
+    "static/media/Admission.jpg": "/static/media/Admission.21701fd4b0f19fc1f494.jpg",
+    "static/media/Parent1.jpg": "/static/media/Parent1.1cd51c03d28d05a63631.jpg",
+    "static/media/parent3.jpg": "/static/media/parent3.a940de8aa740e34b1c62.jpg",
+    "static/media/bg.jpg": "/static/media/bg.1f1adce0b0e02877d770.jpg",
+    "static/media/About.jpg": "/static/media/About.cec7db1af394d1bb1770.jpg",
+    "static/media/science class.webp": "/static/media/science class.762b4bfdfb4c6baa10ca.webp",
+    "static/media/Parent2.jpg": "/static/media/Parent2.fa7545525dc58338f505.jpg",
+    "static/media/class room.webp": "/static/media/class room.642553d76764d8842c5d.webp",
+    "static/media/Charity.jpg": "/static/media/Charity.ce4e1b412775b705d759.jpg",
+    "static/media/Academics.jpg": "/static/media/Academics.ebd28390221f28e96d08.jpg",
+    "static/media/sports.jpeg": "/static/media/sports.4e2e58a9d16f4b9ae0c6.jpeg",
+    "static/media/cultural-day.jpeg": "/static/media/cultural-day.d0f55fdd4154aa0e7fc7.jpeg",
+    "static/media/graduation-ceremony.jpeg": "/static/media/graduation-ceremony.10c09a3c0f080f3ec7f9.jpeg",
+    "static/media/Teacher.jpeg": "/static/media/Teacher.88f958680f4b2872e357.jpeg",
+    "static/media/principal2.jpeg": "/static/media/principal2.153bcf1c47dc9daa3a7b.jpeg",
+    "static/media/graduations.jpeg": "/static/media/graduations.4486b6969df964c1a261.jpeg",
+    "static/media/debate.jpeg": "/static/media/debate.63b19b54f83a43921fd6.jpeg",
+    "static/media/annual-sports.jpeg": "/static/media/annual-sports.45cc6f3b8c2c59814534.jpeg",
+    "index.html": "/index.html",
+    "main.0b85a08a.css.map": "/static/css/main.0b85a08a.css.map",
+    "main.2b3a4b82.js.map": "/static/js/main.2b3a4b82.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0b85a08a.css",
+    "static/js/main.2b3a4b82.js"
+  ]
+}

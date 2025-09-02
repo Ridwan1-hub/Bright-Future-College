@@ -1,0 +1,161 @@
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url("../assets/bg.jpg")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.5); /* fade effect */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  text-align: center;
+  color: white;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+}
+
+/* Principal Section */
+.principal {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 50px 20px;
+  background: #f9f9f9;
+  flex-wrap: wrap;
+
+}
+
+.principal img {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  object-fit: cover;
+  margin: 20px;
+  ;
+}
+
+.principal-text {
+  max-width: 600px;
+  margin: 20px;
+  text-align: justify;
+}
+
+.principal-text h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Why Us */
+.why-us {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.why-us h2 {
+  margin-bottom: 30px;
+}
+
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0d1b2a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px #333;
+  transition: transform 0.3s;
+  color: #fff
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Gallery */
+.gallery {
+  padding: 50px 35px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.gallery h2 {
+  margin-bottom: 15px;
+}
+
+.gallery {
+  display: flex;
+  /*grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));*/
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .principal {
+    flex-direction: column;
+  }
+}
+
+
+
+.about-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: #0d1b2a;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  padding: 10px 20px;
+}
+
+
+ .abut-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+} 
+
+.about-btn:hover {
+  background: #3c5a7a; 
+  transform: translateY(-3px);
+}
